@@ -1,0 +1,6 @@
+{
+  "name": "Aero-Design Intelligence Suite (ADIS)",
+  "description": "Intelligent aerospace design automation toolset for CATIA data validation, ERP-integrated BOM generation, and standard part modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
